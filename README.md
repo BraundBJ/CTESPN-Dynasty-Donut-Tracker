@@ -10,8 +10,8 @@
 | 1 | White Bower(s) | 7 | Jordan Addison, Romeo Doubs | — | Oronde Gadsden | Ladd McConkey | Ladd McConkey | — | — | Emanuel Wilson | — | — | Rachaad White | — | — |
 | 3 | Aw, Shoughs | 3 | Colston Loveland, Kyle Pitts Sr. | — | — | — | — | — | — | — | — | — | — | Chase McLaughlin | — |
 | 3 | Decatur Staleys | 3 | — | — | — | — | — | Jake Bates, Juwan Johnson | — | — | — | — | Juwan Johnson | — | — |
-| 3 | George Kitten🐈 | 3 | — | — | — | — | — | Cam Skattebo | — | Omar Cooper Jr., Zay Flowers | — | — | — | — | — |
 | 3 | Naberhood Watch | 3 | — | Marvin Harrison Jr. | — | — | — | — | — | Tre Tucker | — | — | J.K. Dobbins | — | — |
+| 3 | 宰近平 | 3 | — | — | — | — | — | Cam Skattebo | — | Omar Cooper Jr., Zay Flowers | — | — | — | — | — |
 | 7 | Steve | 2 | — | — | — | — | — | — | — | — | — | Xavier Worthy | — | Ryan Flournoy | — |
 | 8 | Captain Jahmyrica | 1 | — | — | — | — | — | — | Breece Hall | — | — | — | — | — | — |
 | 8 | LEASTIMNOTDRINKINGBRIAN | 1 | — | — | — | — | — | — | — | Will Reichard | — | — | — | — | — |
